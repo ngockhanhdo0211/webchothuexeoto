@@ -24,8 +24,8 @@
                         <i class="fas fa-phone rounded-circle"></i>
                     </div>
                     <h4 class="mt-sm-4 mt-3 mb-3">Điện thoại</h4>
-                    <p>0962384503
-                        <label>0962384503</label>
+                    <p>0886442312
+                        <label>0886442312</label>
                     </p>
                 </div>
             </div>
@@ -37,7 +37,7 @@
                     <h4 class="mt-sm-4 mt-3 mb-3">Email</h4>
                     <p>
                         <label>
-                            <a href="mailto:info@example.com">bookingcar@gmail.com</a>
+                            <a href="mailto:info@example.com">ngockhanhdo0211@gmail.com</a>
                         </label>
                     </p>
                 </div>
